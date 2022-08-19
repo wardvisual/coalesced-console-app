@@ -3,3 +3,5 @@
 newrelic_agent.*
 
 build
+config.bat
+node_modules
